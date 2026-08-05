@@ -30,7 +30,7 @@ function updatePlayers() {
       <div class="player-card${activeClass}" id="player-${player.id}">
         <div class="player-meta">
           <div class="player-name">${formatName(player.name)}</div>
-          ${player.id === currentHolderId ? '<div class="player-badge">BOMB</div>' : ''}
+          ${player.id === currentHolderId ? '<div class="player-badge bomb-badge">💣 BOMB</div>' : ''}
         </div>
         <div>${hostBadge}</div>
       </div>
