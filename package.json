@@ -1,0 +1,13 @@
+{
+  "name": "bomb-pass",
+  "version": "1.0.0",
+  "description": "3人で遊べるリアルタイム爆弾回しゲーム",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.4",
+    "socket.io": "^4.7.2"
+  }
+}

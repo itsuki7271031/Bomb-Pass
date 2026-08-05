@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bomb Pass</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-shell">
+    <header class="title-box">
+      <h1>Bomb Pass</h1>
+      <p>3人で爆弾を回し合い、生き残れ！</p>
+    </header>
+
+    <section class="status-panel">
+      <div class="timer-box">
+        <span>残り時間</span>
+        <div id="overallTime" class="timer-value">30.0</div>
+      </div>
+      <div class="key-box">
+        <span>次のキー</span>
+        <div id="currentKey" class="key-value">---</div>
+      </div>
+      <div class="hint-box" id="hintText">3人が揃うまでお待ちください</div>
+    </section>
+
+    <section class="players-panel" id="playersList"></section>
+
+    <section class="control-panel">
+      <button id="startButton" class="start-button" disabled>ゲーム開始</button>
+      <button id="restartButton" class="restart-button hidden">もう一度遊ぶ</button>
+    </section>
+
+    <section class="result-panel hidden" id="resultPanel">
+      <div class="result-card">
+        <h2 id="resultTitle">WIN</h2>
+        <p id="resultMessage"></p>
+      </div>
+    </section>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
