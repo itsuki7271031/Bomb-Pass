@@ -10,11 +10,11 @@ const MAX_PLAYERS = 3;
 const PASS_KEYS = ['Space', 'Enter', 'A', 'J', 'K', 'L'];
 const GAME_TIME = 30;
 const HOLD_STAGES = [
-  { threshold: 24, limit: 1.0 },
-  { threshold: 18, limit: 0.8 },
-  { threshold: 12, limit: 0.6 },
-  { threshold: 6, limit: 0.5 },
-  { threshold: 0, limit: 0.4 }
+  { threshold: 24, limit: 3.0 },
+  { threshold: 18, limit: 2.5 },
+  { threshold: 12, limit: 2.0 },
+  { threshold: 6, limit: 1.5 },
+  { threshold: 0, limit: 1.2 }
 ];
 
 const room = {
